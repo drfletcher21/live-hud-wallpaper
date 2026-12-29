@@ -31,6 +31,6 @@ Source layout: `src/com/fletch/livehud/` (wallpaper service + launcher activity)
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+GPL-3.0 — see [LICENSE](LICENSE). This project is copyleft: anyone may add to the code, and everything added stays open under the same GPL-3.0 license. Contributions welcome via fork + pull request — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 *Dirty Irwin Media Group*
