@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#050b12"/>
+<g stroke="#39d5e8" fill="none" opacity="0.9"><circle cx="450" cy="250" r="150"/><circle cx="450" cy="250" r="105"/><circle cx="450" cy="250" r="55"/></g>
+<g fill="#bff3ff" font-family="monospace"><text x="40" y="55" font-size="30">DIRTY IRWIN MEDIA</text><text x="40" y="90" font-size="18" fill="#39d5e8">LIVE HUD // FIRMAMENT MODE</text><text x="40" y="470" font-size="18">POLARIS * N · BAT 87% · SIM telemetry labeled</text><text x="40" y="500" font-size="16" fill="#ffd479">IT'S ALWAYS WEDNESDAY IN FLETCHADELPHIA ;^)</text></g>
+<g fill="#ffffff"><circle cx="450" cy="100" r="4"/><circle cx="360" cy="180" r="2.5"/><circle cx="545" cy="205" r="2.5"/><circle cx="500" cy="330" r="2.5"/><circle cx="390" cy="350" r="2.5"/></g>
+<path d="M120 430 Q450 350 780 430" stroke="#9fd8ff" fill="none" stroke-width="3"/>
+<text x="450" y="255" fill="#ffd479" font-family="monospace" font-size="20" text-anchor="middle">✦</text>
+</svg>
